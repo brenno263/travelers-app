@@ -31,7 +31,7 @@ new Repo({
 	sharePolicy: async () => false,
 });
 
-app.get("/", (req, res) => {
+app.get("/", (_req, res) => {
 	res.send("Automerge Repo Signaling Server is running!");
 });
 
